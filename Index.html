@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101820">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Football Edge">
+
+<title>Football Edge Classic 2.0</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101820;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: linear-gradient(135deg,#182c3b,#102820);
+  text-align: center;
+  padding: 30px 15px;
+  border-bottom: 3px solid #00e59b;
+}
+
+h1 {
+  color: #00e59b;
+  margin: 5px;
+  font-size: 28px;
+}
+
+.subtitle {
+  color: #b8cbd4;
+  font-size: 14px;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 18px;
+}
+
+.card {
+  background: #1c3040;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+
+h2 {
+  color: #00e59b;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  color: #d4e4eb;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #496477;
+  background: #10202d;
+  color: white;
+  font-size: 17px;
+}
+
+.odds {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 14px;
+  background: #00e59b;
+  color: #102020;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #31566b;
+  color: white;
+}
+
+button:active {
+  opacity: .75;
+}
+
+.result {
+  background: #102635;
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.percent {
+  color: #00e59b;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.bar {
+  height: 13px;
+  background: #344b59;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.fill {
+  height: 100%;
+  background: #00e59b;
+}
+
+.rank {
+  padding: 12px;
+  margin: 8px 0;
+  background: #274356;
+  border-radius: 10px;
+}
+
+.winner {
+  border: 2px solid #00e59b;
+  background: #143a32;
+}
+
+.error {
+  background: #743333;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.note {
+  color: #b8cbd4;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  color: #9fb6c3;
+  padding: 20px;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>⚽ FOOTBALL EDGE</h1>
+  <div class="subtitle">
+    CLASSIC 2.0 • ODDS • SEEDING • SIMULERING
+  </div>
+</header>
+
+<main>
+
+<div class="card">
